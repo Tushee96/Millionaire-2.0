@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+  <meta charset="UTF-8">
+  <title>Хэн Саятан Бэ?</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="game">
+  <h1>Дота асуулт?</h1>
+
+  <div class="top">
+    <div id="timer">30</div>
+    <div class="lifelines">
+      <button onclick="use5050()">50-50</button>
+      <button onclick="phoneFriend()">📞</button>
+      <button onclick="askAudience()">👥</button>
+    </div>
+  </div>
+
+  <div id="question"></div>
+
+  <div class="answers">
+    <button id="a0" onclick="selectAnswer(0)"></button>
+    <button id="a1" onclick="selectAnswer(1)"></button>
+    <button id="a2" onclick="selectAnswer(2)"></button>
+    <button id="a3" onclick="selectAnswer(3)"></button>
+  </div>
+
+  <div id="audience" class="hidden">
+    <div class="bar" id="bar0"></div>
+    <div class="bar" id="bar1"></div>
+    <div class="bar" id="bar2"></div>
+    <div class="bar" id="bar3"></div>
+  </div>
+
+  <div id="ladder"></div>
+
+  <div id="end" class="hidden">
+    <h2 id="endText"></h2>
+    <button onclick="restart()">Дахин тоглох</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
